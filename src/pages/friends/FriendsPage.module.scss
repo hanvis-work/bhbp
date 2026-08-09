@@ -1,0 +1,56 @@
+.page { display: grid; gap: 16px; padding-bottom: 20px; }
+.hero, .rewardCard, .linkCard, .summaryCard, .friendsCard, .noteCard { border: 1px solid var(--card-border); border-radius: var(--card-radius); background: var(--card-bg); box-shadow: var(--card-shadow); backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate)); }
+.hero { position: relative; display: flex; gap: 14px; margin-top: 12px; padding: 16px; overflow: hidden; }
+.hero::after { position: absolute; right: -52px; bottom: -64px; width: 160px; height: 160px; border-radius: 50%; background: rgba(103, 158, 244, .12); content: ""; filter: blur(28px); }
+.heroIcon { display: grid; width: 48px; height: 48px; flex: 0 0 auto; place-items: center; border-radius: 16px; color: #ddebff; background: linear-gradient(145deg, #3f75aa, #172b46); box-shadow: inset 0 1px rgba(255, 255, 255, .12); }
+.heroContent { position: relative; z-index: 1; display: grid; gap: 7px; }
+.heroContent span, .sectionLabel { color: #8dbbff; font-size: 12px; font-weight: var(--font-weight-semibold); letter-spacing: .04em; text-transform: uppercase; }
+.heroContent h2 { margin: 0; color: #edf4fb; font-size: 30px; font-weight: var(--font-weight-semibold); line-height: 1; letter-spacing: -.06em; }
+.heroContent p { margin: 0; color: #8998a8; font-size: 13px; line-height: 1.45; }
+.rewardCard { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 15px; overflow: hidden; }
+.rewardCard::after { position: absolute; inset: auto -34px -48px auto; width: 120px; height: 120px; border-radius: 50%; background: rgba(142, 101, 231, .1); content: ""; filter: blur(26px); }
+.rewardContent { position: relative; z-index: 1; display: grid; gap: 5px; }
+.rewardContent span { color: #9fc7ff; font-size: 12px; font-weight: var(--font-weight-semibold); letter-spacing: .04em; text-transform: uppercase; }
+.rewardContent strong { color: #f2f7ff; font-size: 22px; font-weight: var(--font-weight-semibold); letter-spacing: -.04em; }
+.rewardContent p { margin: 0; color: #7f8fa1; font-size: 13px; line-height: 1.35; }
+.rewardBox { position: relative; z-index: 1; display: grid; width: 58px; height: 58px; flex: 0 0 auto; place-items: center; border: 1px solid rgba(255, 255, 255, .08); border-radius: 18px; color: #b59aff; background: rgba(142, 101, 231, .13); }
+.linkCard { display: grid; gap: 10px; padding: 15px; }
+.linkBox { overflow: hidden; padding: 12px; border: 1px solid rgba(138, 185, 255, .12); border-radius: 14px; color: #dceaff; background: rgba(7, 11, 17, .42); font-size: 12px; font-weight: var(--font-weight-regular); text-overflow: ellipsis; white-space: nowrap; }
+.actions { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
+.copyButton, .telegramButton { display: flex; min-height: 44px; align-items: center; justify-content: center; gap: 8px; border: 0; border-radius: 14px; font-weight: var(--font-weight-semibold); text-decoration: none; cursor: pointer; transition: transform .18s ease, filter .18s ease; }
+.copyButton { color: #eef3f8; background: rgba(255, 255, 255, .1); box-shadow: inset 0 0 0 1px var(--border); }
+.telegramButton { color: #0b0d10; background: #f5f7fb; box-shadow: 0 10px 28px rgba(255, 255, 255, .1); }
+.copyButton:active, .telegramButton:active { transform: scale(.98); }
+.summaryGrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.summaryCard { position: relative; display: grid; min-height: 124px; gap: 7px; padding: 14px; overflow: hidden; color: #8091a4; font-size: 13px; }
+.summaryCard::after { position: absolute; right: -34px; bottom: -42px; width: 112px; height: 112px; border-radius: 50%; background: rgba(67, 130, 218, .08); content: ""; filter: blur(28px); }
+.summaryCard.violet::after { background: rgba(130, 92, 226, .08); }
+.summaryCard.green::after { background: rgba(99, 214, 157, .08); }
+.summaryIcon { display: grid; width: 32px; height: 32px; place-items: center; border-radius: 10px; color: #80b6ff; background: rgba(81, 145, 255, .12); }
+.violet .summaryIcon { color: #b59aff; background: rgba(142, 101, 231, .13); }
+.green .summaryIcon { color: #8ff0ba; background: rgba(99, 214, 157, .12); }
+.summaryCard strong { position: relative; z-index: 1; color: #e9f1fa; font-size: 24px; font-weight: var(--font-weight-semibold); letter-spacing: -.045em; }
+.summaryCard small { position: relative; z-index: 1; color: #58697b; font-size: 11px; font-weight: var(--font-weight-regular); line-height: 1.25; }
+.friendsCard { display: grid; gap: 12px; padding: 15px; }
+.listHeader { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.listHeader h3 { margin: 0; color: #edf3fa; font-size: 16px; font-weight: var(--font-weight-semibold); letter-spacing: -.02em; }
+.listHeader span { display: grid; min-width: 31px; height: 28px; padding: 0 8px; place-items: center; border-radius: 9px; color: #8ab9ff; background: var(--accent-soft); font-size: 12px; font-weight: var(--font-weight-semibold); }
+.friendsList { display: grid; gap: 9px; }
+.friendItem { display: grid; grid-template-columns: 42px 1fr auto; align-items: center; gap: 11px; padding: 11px; border: 1px solid rgba(255, 255, 255, .04); border-radius: 15px; background: rgba(255, 255, 255, .035); }
+.avatar { display: grid; width: 42px; height: 42px; place-items: center; border-radius: 13px; color: #ddebff; background: linear-gradient(145deg, #376b9f, #172b46); font-weight: var(--font-weight-semibold); }
+.friendInfo, .friendReward { display: grid; gap: 3px; }
+.friendInfo { min-width: 0; }
+.friendInfo strong { overflow: hidden; color: #e9f1fa; font-size: 14px; font-weight: var(--font-weight-semibold); text-overflow: ellipsis; white-space: nowrap; }
+.friendInfo span, .friendReward span { color: #647486; font-size: 11px; font-weight: var(--font-weight-regular); }
+.friendReward { justify-items: end; }
+.friendReward strong { color: #9fc7ff; font-size: 14px; font-weight: var(--font-weight-semibold); white-space: nowrap; }
+.noteCard { display: flex; gap: 11px; padding: 14px; color: #8ff0ba; background: linear-gradient(180deg, rgba(99, 214, 157, .08), rgba(22, 25, 30, .74)); }
+.noteCard svg { flex: 0 0 auto; margin-top: 1px; }
+.noteCard p { margin: 0; color: #8494a5; font-size: 13px; line-height: 1.45; }
+@media (max-width: 430px) {
+  .summaryGrid { grid-template-columns: 1fr; }
+}
+@media (max-width: 390px) {
+  .hero { flex-direction: column; }
+  .actions { grid-template-columns: 1fr; }
+}

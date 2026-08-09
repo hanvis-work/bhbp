@@ -1,0 +1,234 @@
+.page {
+  display: grid;
+  gap: 12px;
+  padding-bottom: 18px;
+  animation: enter 0.35s ease both;
+}
+
+.streakCard,
+.playCard {
+  border: 1px solid var(--card-border);
+  border-radius: var(--card-radius);
+  background: var(--card-bg);
+  box-shadow: var(--card-shadow);
+  backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate));
+}
+
+.streakCard {
+  display: grid;
+  gap: 12px;
+  padding: 14px;
+}
+
+.streakLabel {
+  color: #edf5ff;
+  font-size: 12px;
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.days {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.day {
+  display: grid;
+  min-height: 42px;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.045);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.035);
+}
+
+.day strong {
+  color: #8796a9;
+  font-size: 13px;
+  font-weight: var(--font-weight-semibold);
+}
+
+.completed {
+  background: rgba(99, 214, 157, 0.08);
+}
+
+.completed strong {
+  color: #9deabd;
+}
+
+.current {
+  border-color: rgba(138, 185, 255, 0.42);
+  background: linear-gradient(180deg, rgba(138, 185, 255, 0.18), rgba(94, 153, 255, 0.08));
+  box-shadow: 0 0 0 1px rgba(138, 185, 255, 0.1), 0 14px 28px rgba(94, 153, 255, 0.12);
+}
+
+.current strong {
+  color: #edf6ff;
+}
+
+.streakMeta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.streakMeta div {
+  display: grid;
+  gap: 3px;
+}
+
+.streakMeta strong {
+  color: #f1f7ff;
+  font-size: 15px;
+  font-weight: var(--font-weight-semibold);
+}
+
+.streakMeta span {
+  color: #8e9dae;
+  font-size: 12px;
+}
+
+.attemptsBonus {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px;
+  border-radius: 14px;
+  background: rgba(7, 11, 17, 0.34);
+}
+
+.attemptsBonus div {
+  display: grid;
+  gap: 3px;
+}
+
+.attemptsBonus span {
+  color: #77869a;
+  font-size: 11px;
+}
+
+.attemptsBonus strong {
+  flex: 0 0 auto;
+  color: #dbeaff;
+  font-size: 12px;
+  font-weight: var(--font-weight-semibold);
+}
+
+.playCard {
+  position: relative;
+  display: grid;
+  gap: 16px;
+  min-height: 278px;
+  overflow: hidden;
+  padding: 16px;
+}
+
+.playCard::before {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 76% 16%, rgba(255, 80, 80, 0.22), transparent 32%),
+    radial-gradient(circle at 20% 10%, rgba(94, 153, 255, 0.18), transparent 36%),
+    linear-gradient(145deg, rgba(255, 255, 255, 0.08), transparent 46%);
+  content: "";
+  pointer-events: none;
+}
+
+.glow {
+  position: absolute;
+  right: -92px;
+  bottom: -116px;
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  background: rgba(255, 71, 87, 0.2);
+  filter: blur(42px);
+}
+
+.badge {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  width: fit-content;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 11px;
+  border: 1px solid rgba(255, 92, 112, 0.16);
+  border-radius: 999px;
+  color: #ffb0ba;
+  background: rgba(255, 71, 87, 0.1);
+  font-size: 11px;
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: 12px;
+  align-self: center;
+}
+
+.content h1 {
+  max-width: 360px;
+  margin: 0;
+  color: #f7fbff;
+  font-size: clamp(26px, 7.8vw, 38px);
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: -0.055em;
+  line-height: 0.98;
+}
+
+.content p {
+  max-width: 390px;
+  margin: 0;
+  color: #8e9dae;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.playButton {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  min-height: 52px;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  margin-top: auto;
+  border-radius: 17px;
+  color: #07101e;
+  background: linear-gradient(135deg, #d8eaff, #74a9ff 46%, #f0a2ad);
+  box-shadow: 0 18px 36px rgba(94, 153, 255, 0.26);
+  font-size: 15px;
+  font-weight: var(--font-weight-semibold);
+  text-decoration: none;
+}
+
+@media (max-width: 390px) {
+  .playCard {
+    min-height: 260px;
+  }
+
+  .attemptsBonus {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@keyframes enter {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

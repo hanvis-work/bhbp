@@ -1,0 +1,29 @@
+.app {
+  min-height: 100svh;
+  overflow: hidden;
+  position: relative;
+  background: var(--bg);
+  color: #f2f4f7;
+}
+
+.grid {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.3;
+  background-image:
+    linear-gradient(rgba(127, 145, 168, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(127, 145, 168, 0.035) 1px, transparent 1px);
+  background-size: 38px 38px;
+  mask-image: linear-gradient(to bottom, black, transparent 76%);
+}
+
+.main {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 560px;
+  min-height: 100svh;
+  margin: 0 auto;
+  padding: 50px 15px 80px;
+}

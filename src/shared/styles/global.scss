@@ -1,0 +1,45 @@
+@font-face { font-family: "SF-pro"; src: url("../assets/fonts/SF-Pro/SF-Pro-Display-Regular.otf") format("opentype"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "SF-pro"; src: url("../assets/fonts/SF-Pro/SF-Pro-Display-Medium.otf") format("opentype"); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "SF-pro"; src: url("../assets/fonts/SF-Pro/SF-Pro-Display-Semibold.otf") format("opentype"); font-weight: 600; font-style: normal; font-display: swap; }
+
+:root {
+  --bg: #080b10;
+  --surface: rgba(24, 27, 32, .62);
+  --surface-strong: rgba(22, 25, 30, .78);
+  --surface-highlight: rgba(255, 255, 255, .1);
+  --border: rgba(255, 255, 255, .08);
+  --border-soft: rgba(255, 255, 255, .05);
+  --card-bg: linear-gradient(180deg, rgba(255, 255, 255, .055), rgba(22, 25, 30, .74));
+  --card-border: rgba(255, 255, 255, .075);
+  --card-radius: 20px;
+  --card-shadow: 0 16px 42px rgba(0, 0, 0, .24), inset 0 1px rgba(255, 255, 255, .045);
+  --text: #f2f4f7;
+  --text-muted: #87909b;
+  --text-subtle: #626b77;
+  --accent: #8ab9ff;
+  --accent-strong: #5e99ff;
+  --accent-soft: rgba(103, 158, 244, .14);
+  --bg-card-contrast: #ffffff;
+  --text-contrast: #0b0d10;
+  --r-lg: 14px;
+  --glass-blur: 24px;
+  --glass-saturate: 1.55;
+  --shadow-glass: 0 18px 50px rgba(0, 0, 0, .28), inset 0 1px rgba(255, 255, 255, .06);
+  --font-main: SF-pro, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Oxygen, Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica Neue, sans-serif;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  color: #f2f4f7;
+  background: var(--bg);
+  font-family: var(--font-main);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* { box-sizing: border-box; }
+html { min-width: 320px; min-height: 100%; background: var(--bg); }
+body { min-width: 320px; min-height: 100svh; margin: 0; background: var(--bg); }
+strong { font-weight: var(--font-weight-semibold); }
+button, input, textarea, select { font: inherit; }
